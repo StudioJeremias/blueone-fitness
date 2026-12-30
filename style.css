@@ -79,3 +79,9 @@ figcaption{display:flex;align-items:center;gap:11px;margin-top:13px;font-weight:
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}.js :is([data-v] *,[data-w] *,.tem__i,.ft,.loc iframe,.fim__h *){opacity:1!important;clip-path:none!important}.js [data-w] .w>span{transform:none!important}.js .tem__i{transform:none!important}}
 
 html,body{overflow-x:clip}
+/*fdo*/
+.topo{position:relative;z-index:0}.fdo{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask:radial-gradient(ellipse 24.8% 51.5% at 50% 53.2%,transparent 82%,#000 118%);mask:radial-gradient(ellipse 24.8% 51.5% at 50% 53.2%,transparent 82%,#000 118%)}
+.fdo i{position:absolute;display:block;width:clamp(420px,43vw,860px);aspect-ratio:1;margin:0;background:center/100% 100% no-repeat}.fdo .fdo__e{left:0;bottom:0;background-image:url(img/fundo-e.svg)}.fdo .fdo__d{right:0;top:0;background-image:url(img/fundo-d.svg)}
+@media (max-width:700px){.fdo{-webkit-mask:linear-gradient(#000 8.3%,transparent 19.3%,transparent 89.1%,#000 96.1%);mask:linear-gradient(#000 8.3%,transparent 19.3%,transparent 89.1%,#000 96.1%)}.fdo i{width:78vw}}
+@media (prefers-reduced-motion:no-preference){.fdo__e{animation:fdoE 1.4s cubic-bezier(.2,.8,.2,1) .9s backwards}.fdo__d{animation:fdoD 1.4s cubic-bezier(.2,.8,.2,1) .9s backwards}@keyframes fdoE{from{opacity:0;translate:-60px 40px}}@keyframes fdoD{from{opacity:0;translate:60px -40px}}}
+/*fim fdo*/
